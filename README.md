@@ -1,5 +1,7 @@
 # 机器人互动摄影 · Robot Portrait Agent
 
+[查看机械臂摄影作品集](https://cc-nativelab.github.io/robot-portrait-agent/) · [产品与技术文档](https://cc-nativelab.github.io/robot-portrait-agent/#documentation)
+
 **作者：邓羽希（chloe）**
 
 将商家吸引路人驻足的需求，做成可观看、可参与、可带走照片的机器人摄影体验。系统以 **Claude 多模态构图 + MediaPipe 本地跟踪 + UR 机械臂反馈控制**，串联邀请、引导、倒计时、拍摄和临时分享。
