@@ -1,6 +1,6 @@
 # 机器人互动摄影 · Robot Portrait Agent
 
-[查看机械臂摄影作品集](https://cc-nativelab.github.io/robot-portrait-agent/) · [产品与技术文档](https://cc-nativelab.github.io/robot-portrait-agent/#documentation)
+[查看机械臂摄影作品集](https://cc-nativelab.github.io/robot-portrait-agent/) · [产品与技术文档](https://cc-nativelab.github.io/robot-portrait-agent/#documentation) · [下载机械臂源码 ZIP · 9 MB](https://github.com/CC-NativeLab/robot-portrait-agent/blob/main/robot-portrait-source.zip?raw=true) · [浏览最新源码](./vision_mvp/src/leica_tracker/)
 
 **作者：邓羽希（chloe）**
 
